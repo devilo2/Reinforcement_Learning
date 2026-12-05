@@ -427,9 +427,7 @@ python make_report.py
  
 - **AI 대화 증빙**:
    - 보고서 부록에 사용한 생성형 AI 대화 전체 내보내기 파일(PDF/텍스트) 및 공유 링크 첨부
-   • 활용 범위: 3단계 RL Zoo 하이퍼파라미터 매핑, try1~try5 학습 정체 원인 진단 및 하이퍼파라미터 후보 도출, 
-   단계별 평가·변환·배포 코드 및 보고서 시각화 스크립트 작성 보조 
-   • 코드 작성 및 실험 보조 대화 공유 링크: https://claude.ai/share/ea1b9b24
-   f47f-43cf-8ba5-2ec54048627d 
-   • 보고서 작성 및 수정: https://share.gemini.google/Y57Vb7dKDobx , https://share.gemini.google/
-   5lAfwPVxztr1 
+   - • 활용 범위: 3단계 RL Zoo 하이퍼파라미터 매핑, try1~try5 학습 정체 원인 진단 및 하이퍼파라미터 후보 도출, 
+   - 단계별 평가·변환·배포 코드 및 보고서 시각화 스크립트 작성 보조 
+   - • 코드 작성 및 실험 보조 대화 공유 링크: https://claude.ai/share/ea1b9b24f47f-43cf-8ba5-2ec54048627d 
+   - • 보고서 작성 및 수정: https://share.gemini.google/Y57Vb7dKDobx , https://share.gemini.google/5lAfwPVxztr1 
